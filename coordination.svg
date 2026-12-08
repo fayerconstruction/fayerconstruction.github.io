@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600">
+<rect width="900" height="600" fill="#e6e1da"/>
+<circle cx="760" cy="105" r="90" fill="#fff" opacity=".25"/>
+<rect x="290" y="160" width="320" height="330" rx="18" fill="#fff" stroke="#313131" stroke-width="8"/><line x1="350" y1="245" x2="550" y2="245" stroke="#c58b45" stroke-width="16"/><line x1="350" y1="310" x2="550" y2="310" stroke="#75808a" stroke-width="16"/><line x1="350" y1="375" x2="515" y2="375" stroke="#75808a" stroke-width="16"/>
+<text x="450" y="545" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" fill="#252525">Project Coordination</text>
+</svg>

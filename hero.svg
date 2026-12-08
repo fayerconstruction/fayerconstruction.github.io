@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#ece7df"/>
+<rect y="580" width="1200" height="220" fill="#c7b8a5"/>
+<rect x="170" y="300" width="500" height="280" fill="#f7f4ef" stroke="#282828" stroke-width="8"/>
+<polygon points="140,310 420,130 700,310" fill="#8b5e3c"/>
+<rect x="255" y="385" width="110" height="195" fill="#6b7280"/>
+<rect x="455" y="365" width="120" height="110" fill="#cfe3ef" stroke="#444" stroke-width="6"/>
+<rect x="790" y="285" width="80" height="295" fill="#2d3339"/>
+<rect x="870" y="205" width="40" height="375" fill="#2d3339"/>
+<line x1="830" y1="315" x2="1000" y2="315" stroke="#2d3339" stroke-width="22"/>
+<line x1="940" y1="315" x2="940" y2="520" stroke="#2d3339" stroke-width="14"/>
+<rect x="855" y="505" width="170" height="75" rx="8" fill="#d29b46"/>
+<text x="600" y="90" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="48" font-weight="700" fill="#252525">FAYER CONSTRUCTION</text>
+<text x="600" y="140" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" letter-spacing="4" fill="#745c48">CONSTRUCTION • RENOVATION • PROJECT SERVICES</text>
+</svg>

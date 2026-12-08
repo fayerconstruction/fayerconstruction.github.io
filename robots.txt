@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fayerconstruction.github.io/sitemap.xml

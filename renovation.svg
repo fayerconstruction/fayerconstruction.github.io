@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600">
+<rect width="900" height="600" fill="#e6e8e5"/>
+<circle cx="760" cy="105" r="90" fill="#fff" opacity=".25"/>
+<rect x="235" y="185" width="430" height="300" rx="16" fill="#f8f6f1" stroke="#313131" stroke-width="8"/><rect x="315" y="260" width="120" height="120" fill="#d7e6ef"/><rect x="480" y="260" width="95" height="225" fill="#7b6758"/>
+<text x="450" y="545" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" fill="#252525">Renovation Services</text>
+</svg>
